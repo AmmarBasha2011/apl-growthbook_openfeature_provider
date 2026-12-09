@@ -1,20 +1,20 @@
 {
-  "name": "growthbook_openfeature_provider",
-  "package": "growthbook-openfeature-provider",
-  "version": "1.0.0",
-  "title": "مكتبة growthbook_openfeature_provider — مكتبة growthbook_openfeature_provider للغة APL للغة APL",
-  "description": "مكتبة growthbook_openfeature_provider للغة APL. كلمات عربية للغة APL تلف حزمة growthbook_openfeature_provider.",
-  "entry": "growthbook_openfeature_provider_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "growthbook-openfeature-provider"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "growthbook_openfeature_provider"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-growthbook_openfeature_provider"
+ "name": "growthbook_openfeature_provider",
+ "package": "growthbook-openfeature-provider",
+ "version": "1.0.0",
+ "title": "مكتبة growthbook_openfeature_provider للغة APL",
+ "description": "مكتبة growthbook_openfeature_provider للغة APL. كلمات عربية للغة APL تلف حزمة growthbook_openfeature_provider.",
+ "entry": "growthbook_openfeature_provider_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "growthbook-openfeature-provider"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "growthbook_openfeature_provider"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-growthbook_openfeature_provider"
 }
